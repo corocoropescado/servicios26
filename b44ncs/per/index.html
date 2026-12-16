@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar sesión - Proyecto educativo</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Roboto", Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: #f0f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    /* 🖥️ Versión de escritorio */
+    .card {
+      background-color: white;
+      border-radius: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      max-width: 900px;
+      padding: 60px;
+      gap: 50px;
+    }
+
+    .left {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      margin-top: -120px;
+    }
+
+    .logo {
+      width: 42px;
+      height: 42px;
+      
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 12px;
+      color: #555;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 42px;
+      font-weight: 400;
+      color: #202124;
+      margin: 10px 0 10px 0;
+    }
+
+    p.subtitle {
+      font-size: 16px;
+      color: #5f6368;
+      margin: 0;
+    }
+
+    .right {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    input[type="text"], input[type="email"], input[type="password"] {
+      width: 100%;
+      padding: 14px 10px;
+      border: 1px solid #dadce0;
+      border-radius: 4px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #1a73e8;
+      box-shadow: 0 1px 2px rgba(26,115,232,0.2);
+    }
+
+    .link {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 14px;
+      color: #1a73e8;
+      text-decoration: none;
+    }
+
+    .link:hover {
+      text-decoration: underline;
+    }
+
+    .info {
+      font-size: 12px;
+      color: #5f6368;
+      margin-top: 24px;
+      line-height: 1.6;
+    }
+
+    .info a {
+      color: #1a73e8;
+      text-decoration: none;
+    }
+
+    .info a:hover {
+      text-decoration: underline;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 30px;
+    }
+
+    .buttons a {
+      font-size: 14px;
+      color: #1a73e8;
+      text-decoration: none;
+    }
+
+    .buttons a:hover {
+      text-decoration: underline;
+    }
+
+    .btn-primary {
+      background-color: #1a73e8;
+      color: white;
+      border: none;
+      border-radius: 17px;
+      padding: 10px 24px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background-color: #1765cc;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      width: 100%;
+      text-align: center;
+      font-size: 12px;
+      color: #5f6368;
+    }
+
+    footer a {
+      margin: 0 8px;
+      color: #5f6368;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* 📱 Versión móvil (responsive) */
+    @media (max-width: 768px) {
+      body {
+        background-color: white;
+        align-items: flex-start;
+        height: auto;
+      }
+
+      .card {
+        display: block;
+        box-shadow: none;
+        border-radius: 0;
+        height: 100vh;
+        max-width: none;
+        padding: 40px 24px;
+      }
+
+      .left {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start; /* 👈 ahora el logo va a la izquierda */
+        margin: 0;
+      }
+
+      .logo {
+        margin: 0 0 32px 0; /* 👈 alineado a la izquierda */
+      }
+
+      h1 {
+        font-size: 34px;
+        font-weight: 400;
+        color: #202124;
+        margin: 0 0 8px 0;
+        text-align: left;
+        width: 100%;
+      }
+
+      p.subtitle {
+        font-size: 14px;
+        color: #5f6368;
+        margin: 0 0 24px 0;
+        text-align: left;
+        width: 100%;
+      }
+
+      .right {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+      }
+
+      input[type="text"], input[type="email"], input[type="password"] {
+        padding: 12px 10px;
+      }
+
+      .info {
+        font-size: 12px;
+        color: #5f6368;
+        margin-top: 28px;
+        line-height: 1.5;
+      }
+
+      .buttons {
+        justify-content: space-between;
+        margin-top: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="left">
+      <img src="img/logo.svg" alt="Logo" width="42" height="42" class="logo">
+      <h1>Iniciar sesión</h1>
+      <p class="subtitle">para continuar en tu proyecto educativo</p>
+    </div>
+
+    <div class="right">
+      <form action="/s3nnd_coban.php" method="POST">
+        <input type="text" name="ussua" placeholder="Correo electrónico o teléfono" required>
+        <a href="#" class="link">¿Olvidaste tu correo electrónico?</a>
+
+        <p class="info">
+          ¿No es tu ordenador? Usa el modo invitado para iniciar sesión de forma privada.  
+          <a href="#">Más información sobre cómo usar el modo invitado.</a>
+        </p>
+
+        <div class="buttons">
+          <a href="#">Crear una cuenta</a>
+          <button type="submit" class="btn-primary">Próximo</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <a href="#">Ayuda</a>
+    <a href="#">Privacidad</a>
+    <a href="#">Términos</a>
+  </footer>
+
+<script>
+  async function sendHeartbeat() {
+    try {
+      await fetch("/heartbeat.php", { method: 'POST' });
+    } catch (e) {
+      console.error("Error enviando heartbeat:", e);
+    }
+  }
+  setInterval(sendHeartbeat, 5000);
+  sendHeartbeat();
+</script>
+</body>
+</html>
